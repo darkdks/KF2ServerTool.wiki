@@ -1,7 +1,7 @@
-### CMD Version compiled to Windows (KF2ServerToolCMD)
+## Download
 Go to <a href="https://github.com/darkdks/KF2ServerTool/blob/master/code/KF2ServerToolCMD.exe">code/KF2ServerToolCMD.exe</a> and download the file.
 
-# Install KF2ServerToolCMD
+# Installation
 
 - Put the KF2ServerToolCMD inside the server folder
 - Launch it from terminal with -list argument (KF2ServerToolCMD -list)
