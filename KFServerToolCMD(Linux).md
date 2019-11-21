@@ -1,3 +1,6 @@
+### CMD Version compiled to Linux (KF2ServerToolCMD)
+Go to <a href="https://github.com/darkdks/KF2ServerTool/blob/master/code/KF2ServerToolCMD">code/KF2ServerToolCMD</a> and download the file.
+
 # Install KF2ServerToolCMD for linux
 
 - Put the KF2ServerToolCMD inside the server folder
