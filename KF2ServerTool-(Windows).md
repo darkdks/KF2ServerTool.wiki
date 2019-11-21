@@ -3,12 +3,6 @@
 ### GUI Version to Windows (KF2ServerTool):
 Go to <a href="https://github.com/darkdks/KF2ServerTool/releases/latest">release</a> and download the latest KF2ServerToolX.X.X.zip version.
 
-### CMD Version compiled to Windows (KF2ServerToolCMD)
-Go to <a href="https://github.com/darkdks/KF2ServerTool/blob/master/code/KF2ServerToolCMD.exe">code/KF2ServerToolCMD.exe</a> and download the file.
-
-### CMD Version compiled to Linux (KF2ServerToolCMD)
-Go to <a href="https://github.com/darkdks/KF2ServerTool/blob/master/code/KF2ServerToolCMD">code/KF2ServerToolCMD</a> and download the file.
-
 # Install KF2ServerTool for Windows
 
 ### Use in an existing server
