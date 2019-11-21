@@ -18,17 +18,17 @@ Go to <a href="https://github.com/darkdks/KF2ServerTool/blob/master/code/KF2Serv
 
 
 Options:
-**-addmap _<WorkshopID>_**   : Download and add map to entries
+** -addmap _<WorkshopID>_**   : Download and add map to entries
 
-**-addmod _<WorkshopID>_ **  : Download and add mod to entries
+** -addmod _<WorkshopID>_ **  : Download and add mod to entries
 
-**-config <FileName.ini> ** : Specify a custom  KF2ServerToolCMD.ini, if dont exists
+** -config <FileName.ini> ** : Specify a custom  KF2ServerToolCMD.ini, if dont exists
     a new one will be created. Then the tool will work only with the configured KF2Game
     and KFEngine ini specified inside the custom KF2ServerToolCMD ini file.
     Also when this option is set the tool will ignore show items
     that the current config is not subscribed
 
-**-custom <Arguments>**  : Does one o more specied steps
+** -custom <Arguments>**  : Does one o more specied steps
     Custom arguments:
     **aws=_<WorkshopID>_**  : Add specified Workshop subscribe
     **rws=_<WorkshopID>_**  : Remove specified Workshop subscribe
@@ -42,9 +42,9 @@ Options:
     Example: KF2ServerToolCMD -custom ame=KF-MyMap amc=KF-MyMap aws=1234567891
    (This will add just the map entry, the map in server cycle and workshop subscription.)
 
-**-help **: Show this message
+**-help** : Show this message
 
-**-ig**  : Ignore if the server is running (Not recommended)
+**-ig** : Ignore if the server is running (Not recommended)
 
 **-info** : display application and server info
 
@@ -52,25 +52,25 @@ Options:
 
 **-redirect _<URL>_** : set custom redirect
 
-**-redirect off **: disable custom redirect
+**-redirect off** : disable custom redirect
 
-**-remove _<WorkshopID>_ **: Fully remove item
+**-remove _<WorkshopID>_ ** : Fully remove item
 
-**-report **: report all items installed without formatting
+**-report ** : report all items installed without formatting
 
 **-update _<WorkshopID>_** : Update an item from workshop)
 
-**-validate**  : Redownload all subscribed workshop files
+** -validate** : Redownload all subscribed workshop files
 
 **-webadmin on** : enable webadmin
 
 **-webadmin off** : disable webadmin
 
-**-webadmin port _<NUMBER>_ **: set webadmin port (default 8080)
+**-webadmin port _<NUMBER>_ ** : set webadmin port (default 8080)
 
 **-workshop on** : enable workshop redirect
 
 **-workshop off** : disable workshop redirect
 
-**-installserver _<PATH>_**: install a new server the follwing path
+**-installserver _<PATH>_** : install a new server the follwing path
     (if a path is not specified the program will use the current directory)
