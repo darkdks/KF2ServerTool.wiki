@@ -72,8 +72,5 @@ Options:
 
 -workshop off : disable workshop redirect
 
--installserver <PATH>: install a new server the follwing path
+-installserver <PATH>: install a new server the following path
     (if a path is not specified the program will use the current directory)
-
-
-→ E:\KF2_SERVER›
