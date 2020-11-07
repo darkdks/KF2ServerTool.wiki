@@ -53,7 +53,7 @@ Go to the <a href="https://github.com/darkdks/KF2ServerTool/releases/latest">rel
 ## Installing custom mods
 
 1. Navigate to the "Mods" tab, and click the "Add" button. Select your mod, and install.
-   - Mods are installed with the same methods as maps as shown in the above "Custom map instructions" section for both Workshop items, or custom redirect items, just under the "Mods" tab.
+   - Mods are installed with the same methods as maps shown in the above "Custom map instructions" section for both Workshop items, or custom redirect items, except done on the "Mods" tab.
 
 ## Notes and issues:
 
