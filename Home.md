@@ -1,6 +1,6 @@
 ## Welcome to the KF2ServerTool wiki!
-  ### Feel free to edit this wiki to collaborate with other users
-
+ 
+### For main KF2ServerTool(with interface)
 * [K2ServerTool (Windows GUI)](https://github.com/darkdks/KF2ServerTool/wiki/KF2ServerTool-(Windows))
 
 ### For CMD:
